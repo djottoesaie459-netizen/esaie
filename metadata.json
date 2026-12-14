@@ -1,0 +1,6 @@
+{
+  "name": "Oxion Studio",
+  "description": "Studio de création IA connectable à Oxion AI pour générer des images, vidéos et audios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
